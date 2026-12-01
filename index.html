@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oluomachi Blessing Ekwo | Bioinformatics and Biotechnology Portfolio</title>
+<meta name="description" content="Biochemistry graduate. Clinical, protein and genome data analysis with Python.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f6f8;--card:#fff;--ink:#0d2233;--muted:#476071;--line:#d3dfe6;--navy:#0a1a28;--teal:#0a7c8c;--bright:#3ad0c4;--amber:#b97a00;--green:#2f8450;--violet:#6a4fb3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--bright);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:1px solid #1e3a50}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:54px}
+nav b{font:700 17px "Bricolage Grotesque",sans-serif}
+nav div{display:flex;gap:18px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#b9ccd8}
+nav a:hover{color:#fff}
+.hero{position:relative;min-height:680px;display:flex;align-items:flex-end;background:var(--navy);color:#fff;overflow:hidden}
+.hero .bg{position:absolute;top:0;left:0;width:100%;height:76%;object-fit:cover;object-position:50% 28%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,40,0) 28%,rgba(10,26,40,.85) 55%,#0a1a28 70%)}
+.hero .txt{position:relative;width:100%;padding-bottom:34px}
+h1{font-size:clamp(34px,8.4vw,62px);font-weight:800;max-width:14ch}
+.lead{margin-top:14px;font-size:17px;color:#c3d3de;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
+.btn.main{background:var(--bright);border-color:var(--bright);color:var(--navy)}
+.btn:hover{background:#fff;color:var(--navy);border-color:#fff}
+.stats{background:var(--navy);color:#fff;border-top:1px solid #1e3a50}
+.stats .wrap{display:grid;grid-template-columns:repeat(2,1fr)}
+.stats div{padding:16px 10px 16px 0}
+.stats b{display:block;font:800 30px "Bricolage Grotesque",sans-serif;color:var(--bright)}
+.stats span{font-size:14px;color:#b9ccd8}
+section{padding:36px 0 6px}
+h2{font-size:clamp(26px,5vw,36px);font-weight:700;margin-bottom:18px}
+.about{display:grid;gap:18px}
+.about img{width:150px;height:200px;object-fit:cover;object-position:50% 20%;border-radius:10px}
+.about p{font-size:18px;line-height:1.6;max-width:36em}
+.proj{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--c);border-radius:10px;padding:20px 18px;margin-bottom:16px}
+.fig{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.fig b{font:800 clamp(38px,10vw,54px)/1 "Bricolage Grotesque",sans-serif;color:var(--c)}
+.fig span{font-size:14px;color:var(--muted);line-height:1.3}
+.proj h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.proj p{color:var(--muted);margin-bottom:10px}
+.proj .res{color:var(--ink);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chips span{font-size:13px;font-weight:500;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.shot{margin:14px 0 4px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px;text-align:center}
+.shot img{display:inline-block;max-width:100%;height:auto;vertical-align:top}
+.shot figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.go{display:inline-block;margin-top:8px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--c);padding-bottom:1px}
+.go:hover{background:var(--c);color:#fff}
+.k{--c:var(--teal)}.l{--c:var(--amber)}.e{--c:var(--green)}.g{--c:var(--violet)}
+.work{border-top:2px solid var(--ink)}
+.work div{padding:16px 0;border-bottom:1px solid var(--line)}
+.work h3{font-size:19px;margin-bottom:4px}
+.work p{color:var(--muted)}
+.work em{font-style:normal;font-size:14px;font-weight:500;color:var(--teal)}
+.more{display:inline-block;margin-top:14px;font-weight:600}
+.bench{margin:0}
+.bench img{display:block;width:100%;height:auto;border-radius:10px}
+.bench figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{padding:8px 14px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:15px}
+.contact{margin-top:36px;background:var(--navy);color:#fff;padding:36px 0 40px}
+.contact h2{color:#fff}
+.contact p{color:#b9ccd8;margin-bottom:18px}
+.contact ul{list-style:none;display:grid;gap:10px}
+.contact a{display:block;padding:14px 16px;border:1px solid #38566b;border-radius:8px;text-decoration:none;font-weight:500;word-break:break-word}
+.contact a:hover{background:var(--teal);border-color:var(--teal)}
+.contact small{display:block;color:#8fa9ba;font-weight:400;font-size:13px}
+footer{background:var(--navy);color:#8fa9ba;font-size:13px;padding:0 0 26px}
+@media(min-width:760px){
+.hero{min-height:620px;align-items:center}
+.hero .bg{left:auto;right:0;width:58%;height:100%;object-position:50% 24%}
+.hero .shade{background:linear-gradient(90deg,#0a1a28 38%,rgba(10,26,40,.6) 55%,rgba(10,26,40,0) 82%)}
+.hero .txt{padding-bottom:0}
+.hero .txt>*{max-width:46%}
+.hero h1{max-width:12ch}
+.stats .wrap{grid-template-columns:repeat(4,1fr)}
+.about{grid-template-columns:220px 1fr;gap:34px;align-items:start}
+.about img{width:220px;height:290px}
+.proj{padding:26px 28px;display:grid;grid-template-columns:200px 1fr;gap:6px 30px}
+.proj .fig{display:block;grid-row:span 4}
+.proj .fig b{display:block;margin-bottom:6px}
+.shot{grid-column:2}
+.contact ul{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Oluomachi Ekwo</b><div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+<img class="bg" src="images/hero.jpg" alt="Oluomachi working at a laboratory bench with a pipette and sample rack">
+<div class="shade"></div>
+<div class="wrap txt">
+<h1>I turn clinical, protein and genome data into answers.</h1>
+<p class="lead">Biochemistry graduate applying to Master&rsquo;s programs in bioinformatics and biotechnology in France.</p>
+<div class="cta"><a class="btn main" href="#projects">See the projects</a><a class="btn" href="mailto:ekwo.oluomachiblessing@gmail.com">Email me</a></div>
+</div>
+</header>
+<div class="stats"><div class="wrap">
+<div><b>983</b><span>patient records analysed</span></div>
+<div><b>9</b><span>enzymes compared</span></div>
+<div><b>5</b><span>pathogen genomes</span></div>
+<div><b>3</b><span>data types: clinical, protein, genome</span></div>
+</div></div>
+
+<main>
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="about">
+<img src="images/portrait.jpg" alt="Oluomachi in a white lab coat in a laboratory">
+<p>I spent six months in the quality control and analysis lab of a pharmaceutical company. My final-year project exposed albino rats to fruit juices containing nitrate and nitrite, and measured liver and kidney function. My seminar studied the enzymes that release shea butter from the nut. I defended all three. The lab raised the questions. Data analysis and bioinformatics are how I now go after the answers, starting from the basics: Python, statistics and public biological databases.</p>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Selected projects</h2>
+
+<article class="proj k">
+<div class="fig"><b>100%</b><span>test accuracy,<br>random forest</span></div>
+<h3>Chronic kidney disease: clinical data analysis</h3>
+<p>Lab results from 400 patients across 25 features. I cleaned the data, tested which markers separate disease from health, and trained two models.</p>
+<p class="res">Hemoglobin, packed cell volume and serum creatinine led the ranking. All 80 test patients were classified correctly.</p>
+<div class="chips"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>seaborn</span></div>
+<figure class="shot"><a href="images/kidney.jpg" target="_blank" rel="noopener"><img src="images/kidney.jpg" alt="Confusion matrices and top 10 features for the kidney disease models" loading="lazy"></a><figcaption>Confusion matrices for both models and the top 10 features in the random forest</figcaption></figure>
+<a class="go" href="https://www.kaggle.com/code/oluomachibekwo/chronic-kidney-disease-dataset-2">Open notebook</a>
+</article>
+
+<article class="proj l">
+<div class="fig"><b>93%</b><span>of liver disease cases found by random forest</span></div>
+<h3>Liver disease: clinical data analysis</h3>
+<p>Records of 583 patients. About 71% have the disease, so I report precision and recall, not accuracy alone.</p>
+<p class="res">Both models reach 73.5% accuracy. Logistic regression is more precise at 92%, and random forest misses fewer sick patients.</p>
+<div class="chips"><span>Python</span><span>scikit-learn</span><span>Mann-Whitney U</span><span>seaborn</span></div>
+<figure class="shot"><a href="images/liver.jpg" target="_blank" rel="noopener"><img src="images/liver.jpg" alt="Confusion matrices for the liver disease models" loading="lazy"></a><figcaption>Confusion matrices for both models, then lab values by diagnosis: bilirubin and ALT</figcaption></figure>
+<a class="go" href="https://www.kaggle.com/code/oluomachibekwo/liver-patient-record-dataset-2">Open notebook</a>
+</article>
+
+<article class="proj e">
+<div class="fig"><b>9</b><span>enzymes from 3 classes</span></div>
+<h3>Shea butter enzymes: protein property analysis</h3>
+<p>Cellulases, pectinases and proteases used in shea butter extraction, pulled from UniProt. I computed size, charge point, stability and sequence similarity.</p>
+<p class="res">The proteases sit near pH 9 and the other enzymes near pH 4 to 5. Only one of the nine is flagged as unstable.</p>
+<div class="chips"><span>Python</span><span>Biopython</span><span>UniProt API</span><span>Sequence alignment</span></div>
+<figure class="shot"><a href="images/enzymes.jpg" target="_blank" rel="noopener"><img src="images/enzymes.jpg" alt="Heatmap of amino acid composition in nine enzymes" loading="lazy"></a><figcaption>Size, isoelectric point and stability of the nine enzymes</figcaption></figure>
+<a class="go" href="https://www.kaggle.com/code/oluomachibekwo/shea-butter-enzymes-protein-property-analysis">Open notebook</a>
+</article>
+
+<article class="proj g">
+<div class="fig"><b>33&ndash;66%</b><span>GC content across 5 genomes</span></div>
+<h3>Comparative genomics of five bacterial pathogens</h3>
+<p>Complete genomes of M. tuberculosis, S. Typhi, V. cholerae, S. aureus and E. coli from NCBI. I compared GC content, gene counts, GC skew, codon usage and resistance genes.</p>
+<p class="res">M. tuberculosis carries 3 rRNA genes against 16 to 25 in the others, in line with its slow growth.</p>
+<div class="chips"><span>Python</span><span>Biopython</span><span>NCBI Entrez</span><span>GenBank</span></div>
+<figure class="shot"><a href="images/genomes.jpg" target="_blank" rel="noopener"><img src="images/genomes.jpg" alt="GC skew curves for five bacterial genomes" loading="lazy"></a><figcaption>GC skew along each genome, with the likely origin of replication in red</figcaption></figure>
+<a class="go" href="https://www.kaggle.com/code/oluomachibekwo/comparative-genomics-of-five-bacterial-pathogens">Open notebook</a>
+</article>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Data and automation work</h2>
+<div class="work">
+<div><h3>Database to Excel reporting</h3><p>Python pulls records from a PostgreSQL database and writes a formatted Excel report. Built and tested on a 120-row synthetic healthcare dataset.</p><em>Python, PostgreSQL, Excel</em><figure class="shot"><a href="images/work-database.jpg" target="_blank" rel="noopener"><img src="images/work-database.jpg" alt="Python script that reads a PostgreSQL table and writes an Excel file" loading="lazy"></a><figcaption>The Python script: query the database, export the report</figcaption></figure><figure class="shot"><a href="images/work-database-table.jpg" target="_blank" rel="noopener"><img src="images/work-database-table.jpg" alt="pgAdmin table of synthetic patient records" loading="lazy"></a><figcaption>The PostgreSQL table: 120 rows of synthetic patient records</figcaption></figure></div>
+<div><h3>CRM and follow-up system</h3><p>Scans 50+ contacts each morning, emails overdue leads and builds a weekly report.</p><em>Google Sheets, Apps Script, Gmail</em><figure class="shot"><a href="images/work-crm.jpg" target="_blank" rel="noopener"><img src="images/work-crm.jpg" alt="Apps Script execution log for the CRM system" loading="lazy"></a><figcaption>Execution log of the follow-up system in Apps Script</figcaption></figure><figure class="shot"><a href="images/work-crm-sheet.jpg" target="_blank" rel="noopener"><img src="images/work-crm-sheet.jpg" alt="Google Sheets CRM with demo contacts" loading="lazy"></a><figcaption>The CRM sheet with demo contacts</figcaption></figure></div>
+<div><h3>Workflow automations</h3><p>Email attachments to Drive, calendar events to Trello, a booking system and an AI assistant on WhatsApp.</p><em>Zapier, Make.com</em><figure class="shot"><a href="images/work-automation.jpg" target="_blank" rel="noopener"><img src="images/work-automation.jpg" alt="Make.com scenario linking a Tally form, Google Calendar and Gmail" loading="lazy"></a><figcaption>A Make.com scenario: form response, calendar event, confirmation email</figcaption></figure></div>
+</div>
+<a class="more" href="https://omadesk.github.io/omadesk/">See the automation work</a>
+</div></section>
+
+<section><div class="wrap">
+<h2>At the bench</h2>
+<figure class="bench"><img src="images/bench.jpg" alt="Oluomachi in a blue lab coat working at laboratory equipment" loading="lazy"><figcaption>Practical laboratory work</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+<h2>Tools</h2>
+<div class="skills"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Biopython</span><span>seaborn</span><span>SQL</span><span>NCBI</span><span>UniProt</span><span>Kaggle</span><span>GitHub</span></div>
+</div></section>
+</main>
+
+<div class="contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Write to me about the application, or open the code.</p>
+<ul>
+<li><a href="mailto:ekwo.oluomachiblessing@gmail.com">Email<small>ekwo.oluomachiblessing@gmail.com</small></a></li>
+<li><a href="https://www.linkedin.com/in/ekwo-oluomachi-blessing">LinkedIn<small>ekwo-oluomachi-blessing</small></a></li>
+<li><a href="https://www.kaggle.com/oluomachibekwo">Kaggle<small>oluomachibekwo</small></a></li>
+<li><a href="https://github.com/omadesk/oluomachi-ekwo">GitHub<small>omadesk/oluomachi-ekwo</small></a></li>
+</ul>
+</div></div>
+<footer><div class="wrap">&copy; 2026 Oluomachi Blessing Ekwo</div></footer>
+</body>
+</html>
