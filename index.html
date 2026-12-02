@@ -3,90 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oluomachi Blessing Ekwo | Bioinformatics and Biotechnology Portfolio</title>
-<meta name="description" content="Biochemistry graduate. Clinical, protein and genome data analysis with Python.">
+<title>Oluomachi Blessing Ekwo | Biochemistry and Data Analysis Portfolio</title>
+<meta name="description" content="Biochemistry graduate. Clinical, protein and genome data analysis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f6f8;--card:#fff;--ink:#0d2233;--muted:#476071;--line:#d3dfe6;--navy:#0a1a28;--teal:#0a7c8c;--bright:#3ad0c4;--amber:#b97a00;--green:#2f8450;--violet:#6a4fb3}
+:root{--cream:#f2e9d8;--olive:#6f7d2e;--deep:#2f3714;--muted:#5b6240;--soft:rgba(111,125,46,.4)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-body{font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--deep);line-height:1.55;font-size:16px;-webkit-text-size-adjust:100%}
 h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.1;letter-spacing:-.02em}
 a{color:inherit}
-a:focus-visible{outline:3px solid var(--bright);outline-offset:3px}
+a:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:1px solid #1e3a50}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:54px}
-nav b{font:700 17px "Bricolage Grotesque",sans-serif}
-nav div{display:flex;gap:18px;font-size:15px;font-weight:500}
-nav a{text-decoration:none;color:#b9ccd8}
-nav a:hover{color:#fff}
-.hero{position:relative;min-height:680px;display:flex;align-items:flex-end;background:var(--navy);color:#fff;overflow:hidden}
-.hero .bg{position:absolute;top:0;left:0;width:100%;height:76%;object-fit:cover;object-position:50% 28%}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,40,0) 28%,rgba(10,26,40,.85) 55%,#0a1a28 70%)}
-.hero .txt{position:relative;width:100%;padding-bottom:34px}
-h1{font-size:clamp(34px,8.4vw,62px);font-weight:800;max-width:14ch}
-.lead{margin-top:14px;font-size:17px;color:#c3d3de;max-width:32em}
+nav{background:var(--cream);border-bottom:2px solid var(--olive);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 16px;padding-top:10px;padding-bottom:10px}
+nav .brand{position:relative;display:inline-block;padding:11px 30px;font:800 clamp(17px,5vw,22px)/1.1 "Bricolage Grotesque",Georgia,sans-serif;letter-spacing:-.01em;color:var(--cream);text-decoration:none}
+nav .brush{position:absolute;inset:0;width:100%;height:100%;fill:var(--olive)}
+nav .brand span{position:relative}
+nav .links{display:flex;gap:8px;font-size:15px}
+nav .links a{padding:6px 14px;border:1.5px solid var(--olive);border-radius:99px;color:var(--deep);font-weight:600;text-decoration:none}
+nav .links a:hover{background:var(--olive);color:#fff}
+.hero{display:grid;background:var(--cream)}
+.hero .pic{order:-1;height:380px;overflow:hidden}
+.hero .pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 26%;-webkit-mask-image:linear-gradient(180deg,#000 68%,transparent);mask-image:linear-gradient(180deg,#000 68%,transparent)}
+.hero .txt{padding:6px 20px 34px}
+h1{font-size:clamp(36px,9vw,64px);font-weight:800;max-width:14ch}
+.lead{margin-top:14px;font-size:18px;color:var(--muted);max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
-.btn.main{background:var(--bright);border-color:var(--bright);color:var(--navy)}
-.btn:hover{background:#fff;color:var(--navy);border-color:#fff}
-.stats{background:var(--navy);color:#fff;border-top:1px solid #1e3a50}
-.stats .wrap{display:grid;grid-template-columns:repeat(2,1fr)}
-.stats div{padding:16px 10px 16px 0}
-.stats b{display:block;font:800 30px "Bricolage Grotesque",sans-serif;color:var(--bright)}
-.stats span{font-size:14px;color:#b9ccd8}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--olive);color:var(--deep)}
+.btn.main{background:var(--olive);color:#fff}
+.btn:hover{background:var(--deep);border-color:var(--deep);color:#fff}
 section{padding:36px 0 6px}
 h2{font-size:clamp(26px,5vw,36px);font-weight:700;margin-bottom:18px}
-.about{display:grid;gap:18px}
-.about img{width:150px;height:200px;object-fit:cover;object-position:50% 20%;border-radius:10px}
-.about p{font-size:18px;line-height:1.6;max-width:36em}
-.proj{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--c);border-radius:10px;padding:20px 18px;margin-bottom:16px}
+h2::after{content:"";display:block;width:48px;height:3px;background:var(--olive);margin-top:10px}
+main section:not(.aboutfull){padding-top:0;margin-top:30px}
+main section:not(.aboutfull)>.wrap{border-top:1px solid var(--olive);padding-top:34px}
+.aboutfull{display:grid;padding:0}
+.aimg{height:440px;overflow:hidden}
+.aimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 15%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+.atext{padding:6px 20px 28px}
+.atext p{font-size:18px;line-height:1.65;max-width:34em}
+.proj{border:1px solid var(--soft);border-left:6px solid var(--olive);border-radius:10px;padding:20px 18px;margin-bottom:16px}
 .fig{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
-.fig b{font:800 clamp(38px,10vw,54px)/1 "Bricolage Grotesque",sans-serif;color:var(--c)}
+.fig b{font:800 clamp(38px,10vw,54px)/1 "Bricolage Grotesque",sans-serif;color:var(--olive)}
 .fig span{font-size:14px;color:var(--muted);line-height:1.3}
 .proj h3{font-size:22px;font-weight:700;margin-bottom:8px}
 .proj p{color:var(--muted);margin-bottom:10px}
-.proj .res{color:var(--ink);font-weight:500}
+.proj .res{color:var(--deep);font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
-.chips span{font-size:13px;font-weight:500;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
-.shot{margin:14px 0 4px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px;text-align:center}
+.chips span{font-size:13px;font-weight:500;padding:4px 10px;border-radius:99px;border:1px solid var(--olive)}
+.shot{margin:14px 0 4px;border:1px solid var(--soft);border-radius:8px;background:#fff;padding:8px;text-align:center}
 .shot img{display:inline-block;max-width:100%;height:auto;vertical-align:top}
 .shot figcaption{font-size:13px;color:var(--muted);margin-top:6px}
-.go{display:inline-block;margin-top:8px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--c);padding-bottom:1px}
-.go:hover{background:var(--c);color:#fff}
-.k{--c:var(--teal)}.l{--c:var(--amber)}.e{--c:var(--green)}.g{--c:var(--violet)}
-.work{border-top:2px solid var(--ink)}
-.work div{padding:16px 0;border-bottom:1px solid var(--line)}
+.go{display:inline-block;margin-top:8px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--olive);padding-bottom:1px}
+.go:hover{background:var(--olive);color:#fff}
+.work div{border:1px solid var(--soft);border-left:6px solid var(--olive);border-radius:10px;padding:18px 18px 16px;margin-bottom:14px}
 .work h3{font-size:19px;margin-bottom:4px}
 .work p{color:var(--muted)}
-.work em{font-style:normal;font-size:14px;font-weight:500;color:var(--teal)}
+.work em{font-style:normal;font-size:14px;font-weight:600;color:var(--olive)}
 .more{display:inline-block;margin-top:14px;font-weight:600}
 .bench{margin:0}
 .bench img{display:block;width:100%;height:auto;border-radius:10px}
-.bench figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .skills{display:flex;flex-wrap:wrap;gap:8px}
-.skills span{padding:8px 14px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:15px}
-.contact{margin-top:36px;background:var(--navy);color:#fff;padding:36px 0 40px}
-.contact h2{color:#fff}
-.contact p{color:#b9ccd8;margin-bottom:18px}
+.skills span{padding:8px 14px;border-radius:8px;border:1px solid var(--olive);font-weight:500;font-size:15px}
+.contact{margin-top:34px;padding:0 20px 30px}
+.contact .wrap{max-width:940px;border:1px solid var(--soft);border-left:6px solid var(--olive);border-radius:10px;padding:26px 22px 28px}
+.contact p{color:var(--muted);margin-bottom:18px}
 .contact ul{list-style:none;display:grid;gap:10px}
-.contact a{display:block;padding:14px 16px;border:1px solid #38566b;border-radius:8px;text-decoration:none;font-weight:500;word-break:break-word}
-.contact a:hover{background:var(--teal);border-color:var(--teal)}
-.contact small{display:block;color:#8fa9ba;font-weight:400;font-size:13px}
-footer{background:var(--navy);color:#8fa9ba;font-size:13px;padding:0 0 26px}
+.contact a{display:block;padding:14px 16px;border:1px solid var(--olive);border-radius:8px;text-decoration:none;font-weight:500;word-break:break-word}
+.contact a:hover{background:var(--olive);color:#fff}
+.contact small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+.contact a:hover small{color:#f2e9d8}
+footer{color:var(--muted);font-size:13px;padding:0 0 26px}
 @media(min-width:760px){
-.hero{min-height:620px;align-items:center}
-.hero .bg{left:auto;right:0;width:58%;height:100%;object-position:50% 24%}
-.hero .shade{background:linear-gradient(90deg,#0a1a28 38%,rgba(10,26,40,.6) 55%,rgba(10,26,40,0) 82%)}
-.hero .txt{padding-bottom:0}
-.hero .txt>*{max-width:46%}
-.hero h1{max-width:12ch}
-.stats .wrap{grid-template-columns:repeat(4,1fr)}
-.about{grid-template-columns:220px 1fr;gap:34px;align-items:start}
-.about img{width:220px;height:290px}
+nav{position:sticky;top:0}
+html{scroll-padding-top:90px}
+.hero{grid-template-columns:1.05fr 1fr;min-height:620px;align-items:center}
+.hero .pic{order:0;position:relative;height:auto;min-height:620px}
+.hero .pic img{position:absolute;inset:0}
+.hero .pic img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 32%);mask-image:linear-gradient(90deg,transparent,#000 32%)}
+.hero .txt{padding:40px 20px 40px max(20px,calc((100vw - 980px)/2 + 20px))}
+.hero h1{font-size:clamp(44px,5vw,66px)}
+.aboutfull{grid-template-columns:1fr 1fr;min-height:600px;align-items:center}
+.aimg{position:relative;height:auto;min-height:600px}
+.aimg img{position:absolute;inset:0}
+.aimg img{-webkit-mask-image:linear-gradient(90deg,#000 68%,transparent);mask-image:linear-gradient(90deg,#000 68%,transparent)}
+.atext{padding:40px 6vw 40px 36px;max-width:660px}
 .proj{padding:26px 28px;display:grid;grid-template-columns:200px 1fr;gap:6px 30px}
 .proj .fig{display:block;grid-row:span 4}
 .proj .fig b{display:block;margin-bottom:6px}
@@ -96,31 +100,27 @@ footer{background:var(--navy);color:#8fa9ba;font-size:13px;padding:0 0 26px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Oluomachi Ekwo</b><div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="brand" href="#"><svg class="brush" viewBox="0 0 304 62" preserveAspectRatio="none" aria-hidden="true"><path d="M6,17 C32,7 66,13 104,8 C152,3 202,12 252,7 C276,5 291,10 296,17 L298,25 C292,29 297,35 294,41 C290,49 279,53 262,50 C221,57 161,50 111,55 C71,58 40,52 14,51 C8,47 11,41 5,37 C9,31 3,25 6,17 Z M296,20 L299,18 L298,24 Z M293,44 L299,45 L294,48 Z"/></svg><span>Oluomachi Blessing Ekwo</span></a><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero">
-<img class="bg" src="hero.jpg" alt="Oluomachi working at a laboratory bench with a pipette and sample rack">
-<div class="shade"></div>
-<div class="wrap txt">
+<div class="txt">
 <h1>I turn clinical, protein and genome data into answers.</h1>
-<p class="lead">Biochemistry graduate applying to Master&rsquo;s programs in bioinformatics and biotechnology in France.</p>
+<p class="lead">Biochemistry graduate with pharmaceutical quality control training and a data analysis practice.</p>
 <div class="cta"><a class="btn main" href="#projects">See the projects</a><a class="btn" href="mailto:ekwo.oluomachiblessing@gmail.com">Email me</a></div>
 </div>
+<div class="pic"><img src="hero.jpg" alt="Oluomachi working at a laboratory bench with a pipette and sample rack"></div>
 </header>
-<div class="stats"><div class="wrap">
-<div><b>983</b><span>patient records analysed</span></div>
-<div><b>9</b><span>enzymes compared</span></div>
-<div><b>5</b><span>pathogen genomes</span></div>
-<div><b>3</b><span>data types: clinical, protein, genome</span></div>
-</div></div>
 
 <main>
-<section id="about"><div class="wrap">
-<h2>About</h2>
-<div class="about">
-<img src="portrait.jpg" alt="Oluomachi in a white lab coat in a laboratory">
-<p>I spent six months in the quality control and analysis lab of a pharmaceutical company. My final-year project exposed albino rats to fruit juices containing nitrate and nitrite, and measured liver and kidney function. My seminar studied the enzymes that release shea butter from the nut. I defended all three. The lab raised the questions. Data analysis and bioinformatics are how I now go after the answers, starting from the basics: Python, statistics and public biological databases.</p>
-</div>
+<section id="about" class="aboutfull">
+<div class="aimg"><img src="portrait.jpg" alt="Oluomachi in a white lab coat in a laboratory"></div>
+<div class="atext"><h2>About</h2>
+<p>I spent six months in the quality control and analysis lab of a pharmaceutical company. My final-year project exposed albino rats to fruit juices containing nitrate and nitrite, and measured liver and kidney function. My seminar studied the enzymes that release shea butter from the nut. I defended all three. The lab raised the questions. Data analysis and bioinformatics are how I now go after the answers, starting from the basics: Python, statistics and public biological databases.</p></div>
+</section>
+
+<section><div class="wrap">
+<h2>Tools</h2>
+<div class="skills"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Biopython</span><span>seaborn</span><span>SQL</span><span>NCBI</span><span>UniProt</span><span>Kaggle</span><span>GitHub</span></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
@@ -167,6 +167,8 @@ footer{background:var(--navy);color:#8fa9ba;font-size:13px;padding:0 0 26px}
 </article>
 </div></section>
 
+
+
 <section id="work"><div class="wrap">
 <h2>Data and automation work</h2>
 <div class="work">
@@ -178,13 +180,7 @@ footer{background:var(--navy);color:#8fa9ba;font-size:13px;padding:0 0 26px}
 </div></section>
 
 <section><div class="wrap">
-<h2>At the bench</h2>
-<figure class="bench"><img src="bench.jpg" alt="Oluomachi in a blue lab coat working at laboratory equipment" loading="lazy"><figcaption>Practical laboratory work</figcaption></figure>
-</div></section>
-
-<section><div class="wrap">
-<h2>Tools</h2>
-<div class="skills"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Biopython</span><span>seaborn</span><span>SQL</span><span>NCBI</span><span>UniProt</span><span>Kaggle</span><span>GitHub</span></div>
+<figure class="bench"><img src="bench.jpg" alt="Oluomachi in a blue lab coat working at laboratory equipment" loading="lazy"></figure>
 </div></section>
 </main>
 
